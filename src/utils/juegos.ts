@@ -10,6 +10,8 @@ import karaoke from '../assets/juegos/karaokeMaleluchi.jpg'
 import dardos from '../assets/juegos/dardosMaleluchi.jpg'
 import inflable3 from '../assets/juegos/inflableMaleluchi3x3.jpg'
 import miniPingPong from '../assets/juegos/miniPingPongMaleluchi.jpg'
+import inflable6x3Amarillo from '../assets/juegos/inflableMaleluchiAmarillo6x3.jpg'
+import toboganRadioactivo from '../assets/juegos/toboganRadioactivo.jpg'
 
 export const juegos = [
   {
@@ -83,5 +85,17 @@ export const juegos = [
     nombre: 'Mini PingPong',
     dimensiones: '1.85 m x 1.10 m',
     image: miniPingPong,
+  },
+  {
+    id: 13,
+    nombre: 'Inflable 6x3 Amarillo',
+    dimensiones: '6 m x 3 m',
+    image: inflable6x3Amarillo,
+  },
+  {
+    id: 14,
+    nombre: 'Tobogán Radiactivo',
+    dimensiones: '6 m x 4 m',
+    image: toboganRadioactivo,
   },
 ]

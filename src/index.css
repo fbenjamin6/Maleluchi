@@ -21,6 +21,10 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .imgParallax {
   max-width: none;
 }
@@ -69,9 +73,6 @@ h1 {
 
 h3.fredoka {
   font-size: 48px;
-}
-h4 {
-  font-size: 40px;
 }
 
 textarea {

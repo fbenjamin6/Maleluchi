@@ -26,7 +26,7 @@ export function HomePage() {
 
   return (
     <>
-      <Header parallaxScroll={parallaxScroll} />
+      <Header parallaxScroll={parallaxScroll} estaEnInicio={true} />
       <main className='  h-dvh overflow-hidden relative'>
         <Parallax
           ref={parallaxRef}
@@ -91,7 +91,7 @@ export function HomePage() {
             speed={0}
             style={{ zIndex: 10 }}
           >
-            <Footer parallaxScroll={parallaxScroll} />
+            <Footer parallaxScroll={parallaxScroll} estaEnInicio={true} />
           </ParallaxLayer>
         </Parallax>
         <BotonWpp />
