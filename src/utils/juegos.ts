@@ -12,6 +12,7 @@ import inflable3 from '../assets/juegos/inflableMaleluchi3x3.jpg'
 import miniPingPong from '../assets/juegos/miniPingPongMaleluchi.jpg'
 import inflable6x3Amarillo from '../assets/juegos/inflableMaleluchiAmarillo6x3.jpg'
 import toboganRadioactivo from '../assets/juegos/toboganRadioactivo.jpg'
+import inflableCancha from '../assets/juegos/inflableCancha.jpg'
 
 export const juegos = [
   {
@@ -97,5 +98,11 @@ export const juegos = [
     nombre: 'Tobogán Radiactivo',
     dimensiones: '6 m x 4 m',
     image: toboganRadioactivo,
+  },
+  {
+    id: 15,
+    nombre: 'Cancha Inflable',
+    dimensiones: '10 m x 5 m',
+    image: inflableCancha,
   },
 ]
